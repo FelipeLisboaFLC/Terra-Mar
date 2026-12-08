@@ -38,30 +38,26 @@ li a{
     background-color: transparent;
     border: 2px solid var(--color-VerdeOliva);
 }
-
-main img {
+/*////////////////////////////////////////////////////////////////////////////////////////////*/
+body {
     width: 100%;
-    height: 550px;
-    object-fit: cover;
-    display: block;
+    overflow-x: hidden;
 }
 
 .banner {
     width: 100%;
-    height: 550px;
-
-    background-image: url("../assets/images/fundo.jpg");
+    height: 600px;
+    background-image: url("../assets/imagens/FundoTerra&Mar.svg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
-    align-items: center;
+    align-items: end;
 }
 
 .banner-conteudo {
     padding: 30px;
-    color: var(--color-light);
+    color: var(--color-Bege);
 }
 
 .banner h1 {
@@ -85,7 +81,68 @@ main img {
     color: var(--color-Bege);
     text-decoration: none;
     padding: 15px 35px;
-    border-radius: 5px;
+    border-radius: 60px;
     font-family: var(--font-body);
 }
+
+.destaque {
+    color: var(--color-light);
+}
+/*////////////////////////////////////////////////////////////////////////////////////////////*/
+.unidades {
+    background-color: var(--color-Bege);
+    padding: 60px 40px;
+}
+
+.unidades h2 {
+    text-align: center;
+    color: var(--color-Terracota);
+    font-family: var(--font-title);
+    font-size: 40px;
+    text-decoration: underline;
+    margin-bottom: 65px;
+}
+
+.unidades-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.unidade {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.unidade img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.unidade-texto h3 {
+    color: var(--color-Terracota);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.unidade-texto p {
+    color: var(--color-Terracota);
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.unidade-texto span {
+    display: block;
+    color: var(--color-VerdeOliva);
+    font-size: 17px;
+    margin-top: 15px;
+}
+
 
