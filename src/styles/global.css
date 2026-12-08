@@ -1,0 +1,30 @@
+/* ----- RESET ----- */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: #8B4513;
+    --color-dark: #000000;
+    --color-light: #FFFFFF;
+    --color-Bege: #F5E6CC;
+    --color-Terracota: #C94C24;
+    --color-VerdeOliva: #667447;
+
+    --font-size-h1: 65px;
+    --font-size-h2: 58px;
+    --font-size-h3: 48px;
+    --font-size-h4: 38px;
+    --font-size-h5: 28px;
+    --font-size-h6: 18px;
+    --font-size-body: 20px;
+    --font-size-button: 20px;
+    --font-size-caption: 30px;
+
+    --font-title: "Montagu Slab", serif;
+    --font-body: "Nuosu SIL", serif;
+    --font-ui: "Nunito Sans", sans-serif;
+}
