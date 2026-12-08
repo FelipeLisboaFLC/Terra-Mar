@@ -24,9 +24,8 @@ ul{
 
 li a{
     color: var(--color-Bege);
-    text-decoration: none;  
+    text-decoration: 2px underline var(--color-dark);
     font-family: var(--font-size-caption);  
-    border-bottom: 2px solid var(--color-dark);
 }
 
 .btn-primary{
@@ -61,7 +60,7 @@ body {
 }
 
 .banner h1 {
-    font-size: 48px;
+    font-size: var(--font-size-h1);
     font-family: var(--font-title);
     margin-bottom: 30px;
 }
@@ -98,7 +97,7 @@ body {
     text-align: center;
     color: var(--color-Terracota);
     font-family: var(--font-title);
-    font-size: 40px;
+    font-size: var(--font-size-h2);
     text-decoration: underline;
     margin-bottom: 65px;
 }
@@ -126,23 +125,84 @@ body {
 
 .unidade-texto h3 {
     color: var(--color-Terracota);
-    font-size: 30px;
+    font-size: var(--font-size-h3);
     text-align: center;
     margin-bottom: 5px;
 }
 
 .unidade-texto p {
     color: var(--color-Terracota);
-    font-size: 18px;
-    line-height: 1.5;
+    font-size: var(--font-size-body);
     margin-bottom: 10px;
 }
 
 .unidade-texto span {
     display: block;
     color: var(--color-VerdeOliva);
-    font-size: 17px;
+    font-size: var(--font-body);
     margin-top: 15px;
 }
+/*////////////////////////////////////////////////////////////////////////////////////////////*/
 
+.Pratos-P {
+    background-color: var(--color-Bege);
+    padding:  0px 60px;
+}
+
+.Pratos-P h2 {
+    text-align: center;
+    color: var(--color-Terracota);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    text-decoration: underline;
+    margin-bottom: 50px;
+    padding: 80px 0px 80px 0px;
+}
+
+.Pratos-p-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.Pratos-texto {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+
+
+.Pratos-texto img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+.Pratos-descri {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.Pratos-descri h3 {
+    color: var(--color-Terracota);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+}
+
+.Pratos-descri p {
+    color: var(--color-Terracota);
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+   
+}
+
+.Pratos-descri p span {
+    color: var(--color-VerdeOliva);
+    margin-top: 5px;
+}
 
