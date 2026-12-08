@@ -104,8 +104,8 @@ body {
 }
 
 .unidades-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    justify-content: center;
     gap: 35px;
     max-width: 1200px;
     margin: auto;
