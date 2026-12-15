@@ -12,22 +12,21 @@ header{
 }
 
 .logo{
-    width: 85px;
-    height: 85px;
+    width: 90px;
+    height: 90px;
 }
 
 ul{
     display: flex;
     gap: 30px;
     list-style: none;
-    font-size: var(--font-size-body);
 }
 
 li a{
     color: var(--color-Bege);
     text-decoration: 2px underline var(--color-dark);
     font-family: var(--font-size-caption); 
-    font-size: var(--font-size-body);
+    font-size: var(--font-size-caption);
 }
 
 .btn-primary{
