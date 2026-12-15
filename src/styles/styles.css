@@ -20,12 +20,14 @@ ul{
     display: flex;
     gap: 30px;
     list-style: none;
+    font-size: var(--font-size-body);
 }
 
 li a{
     color: var(--color-Bege);
     text-decoration: 2px underline var(--color-dark);
-    font-family: var(--font-size-caption);  
+    font-family: var(--font-size-caption); 
+    font-size: var(--font-size-body);
 }
 
 .btn-primary{
@@ -36,6 +38,7 @@ li a{
     font-family: var(--font-body); 
     background-color: transparent;
     border: 2px solid var(--color-VerdeOliva);
+    font-size: var(--font-size-button);
 }
 /*////////////////////////////////////////////////////////////////////////////////////////////*/
 body {
@@ -387,7 +390,7 @@ body {
 
 /*////////////////////////////////////////////////////////////////////////////////////////////*/
 
-@media (max-width: 768px) {
+@media (max-width: 415px ) {
 
     header {
         flex-direction: column;
