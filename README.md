@@ -170,7 +170,7 @@ Foi utilizado `@media (max-width: 415px)` para ajustar elementos como:
 
 ## ⚙️ Como Executar o Projeto
 
-**Site na Web**
+**Site na**
 [Web](https://terra-mar-23xa.netlify.app) 
 
 O projeto utiliza HTML e CSS, não necessitando de instalação de dependências ou banco de dados.
