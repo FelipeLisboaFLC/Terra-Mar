@@ -325,7 +325,7 @@ body {
     text-align: center;
     color: var(--color-dark);
     font-family: var(--font-body);
-    font-size: var(--font-size-h3);
+    font-size: var(--font-size-h4);
     margin-bottom: 10px;
     padding-left: 10px;
 }
@@ -389,7 +389,7 @@ body {
 
 /*////////////////////////////////////////////////////////////////////////////////////////////*/
 
-@media (max-width: 415px ) {
+@media (max-width: 876px ) {
 
     header {
         flex-direction: column;
