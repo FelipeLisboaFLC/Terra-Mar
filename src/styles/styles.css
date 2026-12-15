@@ -375,7 +375,7 @@ body {
 .footer-redes-social {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
 }
 
 .footer-redes img {
@@ -383,4 +383,129 @@ body {
     width: 55px;
     height: 55px;
     object-fit: contain;
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////*/
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    li a {
+        font-size: 16px;
+    }
+
+    .banner {
+        height: 450px;
+        background-position: center;
+    }
+
+    .banner-conteudo {
+        padding: 20px;
+    }
+
+    .banner h1 {
+        font-size: 35px;
+    }
+
+    .banner p {
+        font-size: 13px;
+    }
+
+    .unidades {
+        padding: 40px 20px;
+    }
+
+    .unidades h2 {
+        font-size: 35px;
+        margin-bottom: 40px;
+    }
+
+    .unidades-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .unidade {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .unidade img {
+        height: 200px;
+    }
+
+    .Cardapio {
+        padding: 40px 15px;
+    }
+
+    .Cardapio h2 {
+        font-size: 38px;
+        margin-bottom: 75px;
+    }
+
+    .Cardapio-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 75px;
+        width: 100%;
+    }
+
+    .Cardapio-texto {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .footer {
+        padding: 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .footer-logo {
+        width: 130px;
+        height: 130px;
+    }
+
+    .footer-texto {
+        max-width: 100%;
+    }
+
+    .footer-texto p {
+        font-size: 15px;
+    }
+
+    .footer-redes {
+        align-items: center;
+    }
+
+    .footer-redes img {
+        width: 45px;
+        height: 45px;
+    }
+
+}
+
+html {
+    scroll-behavior: smooth;
 }
